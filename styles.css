@@ -14,8 +14,6 @@ body {
     background-color: #ffffff;
 }
 
-/* Header */
-
 .header {
     display: flex;
     justify-content: space-between;
@@ -44,8 +42,6 @@ body {
 .navbar a:hover {
     color: #38bdf8;
 }
-
-/* Hero */
 
 .hero {
     min-height: 500px;
@@ -91,8 +87,6 @@ body {
     background-color: #1e293b;
 }
 
-/* General Sections */
-
 .section,
 .packages-section {
     padding: 75px 60px;
@@ -111,8 +105,6 @@ body {
     font-size: 18px;
     margin-bottom: 40px;
 }
-
-/* Cards */
 
 .card-container {
     display: flex;
@@ -167,8 +159,6 @@ body {
     margin-bottom: 20px;
 }
 
-/* Packages */
-
 .packages-section {
     background-color: #f1f5f9;
 }
@@ -202,8 +192,6 @@ body {
     border: 3px solid #2563eb;
 }
 
-/* Contact */
-
 .contact-section {
     text-align: center;
     padding: 80px 20px;
@@ -216,16 +204,12 @@ body {
     margin-bottom: 30px;
 }
 
-/* Footer */
-
 .footer {
     text-align: center;
     padding: 25px;
     background-color: #0f172a;
     color: white;
 }
-
-/* Responsive Design */
 
 @media (max-width: 900px) {
 
@@ -246,8 +230,6 @@ body {
         padding: 60px 30px;
     }
 }
-
-/* Tablet */
 
 @media (max-width: 768px) {
 
@@ -280,8 +262,6 @@ body {
         min-width: 280px;
     }
 }
-
-/* Mobile */
 
 @media (max-width: 600px) {
 
